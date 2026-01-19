@@ -1,0 +1,26 @@
+package backend_api
+
+import (
+    "log"
+    "testing"
+    "regexp"
+    "encoding/json"
+)
+
+type ServerController struct{
+    logger Logger
+    Message string json:"message"
+	const keyServerAddress = "serverAddr"
+}
+
+// for a valid return value.
+func responseWrite(w http.ResponseWriter, r *http.Request) {
+    ctx = r.Context()
+    
+    body, err := ioutil.ReadAll(r.Body)
+	if err != nil {
+		fmt.Printf("could not read body: %s\n", err)
+	}
+    fmt.Printf(body)
+    fmt.Printf(ctx)
+}

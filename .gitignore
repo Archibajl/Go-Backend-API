@@ -21,8 +21,13 @@
 go.work
 go.work.sum
 
-# logging file type
-*.sum
+# Log files
+*.log
+common.log
 
-# env file
+# Environment files
 .env
+.env.local
+
+# Azure credentials
+credentials.json
