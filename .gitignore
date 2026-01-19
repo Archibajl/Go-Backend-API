@@ -23,6 +23,7 @@ go.work.sum
 
 # logging file type
 *.sum
+common.log
 
 # env file
 .env
